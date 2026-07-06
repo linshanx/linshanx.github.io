@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Linshan Xie — Postdoctoral Fellow at HKU, neuroimaging and functional MRI researcher" />
+  <title>Linshan Xie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">L.X.</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero-content reveal">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Linshan Xie</h1>
+      <p class="hero-title">Postdoctoral Fellow · Neuroimaging Researcher</p>
+      <p class="hero-subtitle">Ph.D. @ The University of Hong Kong</p>
+      <p class="hero-intro">
+        Exploring the mysteries of the brain through optogenetic fMRI and multimodal
+        neuroimaging — revealing the dynamic mechanisms of resting-state brain networks.
+      </p>
+      <div class="hero-actions">
+        <a href="#publications" class="btn btn-primary">View Publications</a>
+        <a href="mailto:linshan.xie@connect.hku.hk" class="btn btn-secondary">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-photo reveal">
+      <div class="photo-frame">
+        <img src="assets/photo.png" alt="Linshan Xie" width="280" height="350" />
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title reveal">About Me</h2>
+        <div class="about-grid">
+          <div class="card about-card reveal">
+            <p>
+              I am a Postdoctoral Fellow at the Department of Electrical and Computer Engineering,
+              The University of Hong Kong. My research focuses on
+              <strong>neuroimaging</strong>, <strong>functional MRI (fMRI)</strong>, and
+              <strong>multimodal data processing</strong>. During my Ph.D., advised by
+              Prof. Ed X. Wu and Dr. Alex T.L. Leong, I systematically studied optogenetic fMRI
+              and brain network dynamics.
+            </p>
+            <p>
+              I believe scientific exploration should be both rigorous and warm — telling the
+              story of the brain through data, and illuminating the unknown with technology.
+            </p>
+          </div>
+          <div class="card contact-card reveal" id="contact">
+            <h3>Contact</h3>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:linshan.xie@connect.hku.hk">linshan.xie@connect.hku.hk</a>
+              </li>
+              <li>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+85263497912">+852 6349 7912</a>
+              </li>
+              <li>
+                <span class="contact-label">Address</span>
+                <span>Pok Fu Lam, The University of Hong Kong, Hong Kong SAR</span>
+              </li>
+              <li>
+                <span class="contact-label">Homepage</span>
+                <a href="https://bit.ly/3SQMHDI" target="_blank" rel="noopener">bit.ly/3SQMHDI</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="research">
+      <div class="container">
+        <h2 class="section-title reveal">Research Interests</h2>
+        <div class="tags reveal">
+          <span class="tag">Neuroimaging</span>
+          <span class="tag">Functional MRI (fMRI)</span>
+          <span class="tag">Multimodal Data Processing</span>
+          <span class="tag">MRI Physics</span>
+          <span class="tag">Optogenetic fMRI</span>
+          <span class="tag">Brain Network Dynamics</span>
+          <span class="tag">Machine Learning / Deep Learning</span>
+        </div>
+        <div class="skills-grid reveal">
+          <div class="skill-card">
+            <div class="skill-icon">🧠</div>
+            <h4>Neuroimaging Techniques</h4>
+            <ul class="skill-list">
+              <li>Resting-state fMRI</li>
+              <li>Optogenetic fMRI</li>
+              <li>Simultaneous fMRI-electrophysiology</li>
+              <li>Diffusion-weighted MRI</li>
+              <li>Ultrasound imaging</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">🔬</div>
+            <h4>Experimental Skills</h4>
+            <ul class="skill-list">
+              <li>Animal surgery</li>
+              <li>Stereotactic virus injection</li>
+              <li>Electrode/fiber implantation</li>
+              <li>Anesthesia</li>
+              <li>Histology</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">💻</div>
+            <h4>Programming</h4>
+            <ul class="skill-list">
+              <li>MATLAB</li>
+              <li>Python</li>
+              <li>LaTeX</li>
+              <li>C</li>
+              <li>Verilog</li>
+              <li>MRI pulse sequence programming</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">🌏</div>
+            <h4>Languages</h4>
+            <ul class="skill-list">
+              <li>Mandarin (native)</li>
+              <li>English (fluent)</li>
+              <li>Cantonese (fluent)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <h2 class="section-title reveal">Experience & Education</h2>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content card">
+              <span class="timeline-date">Oct 2025 — Present</span>
+              <h3>Postdoctoral Fellow</h3>
+              <p class="timeline-org">The University of Hong Kong · Electrical and Computer Engineering</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content card">
+              <span class="timeline-date">Sep 2020 — Jul 2025</span>
+              <h3>Ph.D. Candidate</h3>
+              <p class="timeline-org">The University of Hong Kong · Electrical and Electronic Engineering</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content card">
+              <span class="timeline-date">Sep 2016 — Jun 2020</span>
+              <h3>B.S. Student</h3>
+              <p class="timeline-org">University of Electronic Science and Technology of China · School of Electronic Science and Technology</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content card">
+              <span class="timeline-date">Exchange Programs</span>
+              <h3>Exchange Student / Research Intern</h3>
+              <ul class="timeline-org-list">
+                <li>National Taiwan University of Science and Technology · Electronic and Computer Engineering</li>
+                <li>The Hong Kong Polytechnic University · Summer Exchange Program</li>
+                <li>University of Alberta · Radiology and Diagnostic Imaging</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="publications">
+      <div class="container">
+        <h2 class="section-title reveal">Publications</h2>
+
+        <h3 class="subsection-title reveal">Journal Articles</h3>
+        <div class="pub-list">
+          <article class="pub-card card reveal">
+            <span class="pub-badge pub-badge-top">Nature Communications · 2025</span>
+            <p class="pub-title">Brain-wide Resting-state fMRI Network Dynamics Elicited by Activation of Single Thalamic Input</p>
+            <p class="pub-authors"><span class="me">L Xie</span>, X Wang, X Lin, J Wen, T Ma, ATL Leong, EX Wu</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge">eLife · 2025</span>
+            <p class="pub-title">Optogenetic fMRI Unravels the Roles of Primary Olfactory Cortical Outputs in Shaping Dynamic Properties of Long-range Olfactory Networks</p>
+            <p class="pub-authors">T Ma, X Wang, X Lin, J Wen, <span class="me">L Xie</span>, P Cao, ATL Leong, EX Wu</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge">Magnetic Resonance in Medicine · 2021</span>
+            <p class="pub-title">Partial Fourier Reconstruction of Complex MR Images Using Complex-valued Convolutional Neural Networks</p>
+            <p class="pub-authors">L Xiao, Y Liu, Z Yi, Y Zhao, <span class="me">L Xie</span>, P Cao, ATL Leong, EX Wu</p>
+          </article>
+        </div>
+
+        <h3 class="subsection-title reveal">Patent</h3>
+        <div class="pub-list">
+          <article class="pub-card card reveal">
+            <span class="pub-badge">US Patent · US20240095889A1 · 2024</span>
+            <p class="pub-title">Systems and Methods for Magnetic Resonance Image Reconstruction with Denoising</p>
+            <p class="pub-authors">EX Wu, <span class="me">L Xie</span>, J Hu, Y Zhao, C Man</p>
+          </article>
+        </div>
+
+        <h3 class="subsection-title reveal">Conference Papers</h3>
+        <div class="awards-inline reveal">
+          <div class="award-chip">ISMRM Magna Cum Laude (Top 15%) · 2024, 2025, 2026</div>
+          <div class="award-chip">ISMRM Summa Cum Laude (Top 3%) · 2024</div>
+          <div class="award-chip">AMPC Highlights (Top 1%) · 2024</div>
+        </div>
+        <div class="pub-list">
+          <article class="pub-card card reveal">
+            <span class="pub-badge pub-badge-first">ISMRM 2026 <span class="status-highlight">Oral</span> <span class="status-highlight">Magna Cum Laude</span></span>
+            <p class="pub-title">Ongoing Slow Oscillation Shapes Long-range Neural Activity Propagation upon a Single Thalamic Input</p>
+            <p class="pub-authors"><span class="me">L Xie</span>, Y Zhang, J Wen, ATL Leong, EX Wu</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge">ISMRM 2026 <span class="status-highlight">Oral</span></span>
+            <p class="pub-title">Zona Incerta Neural Activity Regulates Sensorimotor Cortical-Subcortical Network Dynamics through Hypothalamus and Striatum</p>
+            <p class="pub-authors">J Wen, <span class="me">L Xie</span>, EX Wu, ATL Leong</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge">ISMRM 2026</span>
+            <p class="pub-title">Functional MRI Reveals Somatosensory Delta Rhythms Drive the Strongest Brain-wide Activation among Sensorimotor Cortices</p>
+            <p class="pub-authors">J Wen, <span class="me">L Xie</span>, Y Zhang, EX Wu, ATL Leong</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge pub-badge-first">ISMRM 2025 <span class="status-highlight">Oral</span> <span class="status-highlight">Magna Cum Laude</span></span>
+            <p class="pub-title">Intra- and Inter-regional Neural Activity Synchronizations Drive rsfMRI Network Dynamics upon Single Thalamic Input</p>
+            <p class="pub-authors"><span class="me">L Xie</span>, X Wang, X Lin, J Wen, ATL Leong, EX Wu</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge">ISMRM 2025 <span class="status-highlight">Oral</span> <span class="status-highlight">Magna Cum Laude</span></span>
+            <p class="pub-title">Optogenetic fMRI Investigation of the Role of Zona Incerta in Regulating Brain-wide Functional Connectivity</p>
+            <p class="pub-authors">J Wen, <span class="me">L Xie</span>, X Wang, T Ma, P Cao, EX Wu, ATL Leong</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge">ISMRM 2025</span>
+            <p class="pub-title">Simultaneous rsfMRI and EEG Reveal the Brain-wide Actions of Delta-gamma Neural Oscillations Coupling</p>
+            <p class="pub-authors">J Wen, <span class="me">L Xie</span>, Q Lyu, Z Zhang, EX Wu, ATL Leong</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge">ISMRM 2025</span>
+            <p class="pub-title">fMRI Examination of the Spatiotemporal Alterations of Brain Networks in Rodent Model of Acute Neuroinflammation</p>
+            <p class="pub-authors">Q Lyu, J Wen, <span class="me">L Xie</span>, T Ma, J Shang, P Cao, EX Wu, ATL Leong, Z Zhang</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge">ISMRM 2025</span>
+            <p class="pub-title">Simultaneous Multi-channel Electroencephalogram (EEG) and Resting-state Functional MRI (rsfMRI)</p>
+            <p class="pub-authors">J Shang, <span class="me">L Xie</span>, Q Lyu, J Wen, Y Zhang, Z Zhang, EX Wu, ATL Leong</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge pub-badge-first">ISMRM 2024 <span class="status-highlight">Oral</span> <span class="status-highlight">Summa Cum Laude</span> <span class="status-highlight">AMPC Highlights</span></span>
+            <p class="pub-title">Single-pulse Optogenetic Perturbation of Thalamo-cortical Networks Reveals Functional Architecture of RsfMRI Networks</p>
+            <p class="pub-authors"><span class="me">L Xie</span>, X Wang, X Lin, T Ma, J Wen, P Cao, ATL Leong, EX Wu</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge pub-badge-first">ISMRM 2024</span>
+            <p class="pub-title">Simultaneous EEG-fMRI Reveals Spontaneous Neural Oscillatory Activity in Cingulate Cortex Underlying Transient RsfMRI Network Dynamics</p>
+            <p class="pub-authors"><span class="me">L Xie</span>, X Lin, X Wang, J Wen, T Ma, J Hu, P Cao, ATL Leong, EX Wu</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge">ISMRM 2024 <span class="status-highlight">Magna Cum Laude</span></span>
+            <p class="pub-title">Optogenetic fMRI Reveals Brain-wide Functional Organization of the Zona Incerta Pathways</p>
+            <p class="pub-authors">J Wen, X Lin, X Wang, T Ma, <span class="me">L Xie</span>, P Cao, EX Wu, ATL Leong</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge">ISMRM 2024 <span class="status-highlight">Oral</span></span>
+            <p class="pub-title">The Role of Inhibitory Thalamic Reticular Nucleus (TRN) in Brain-wide Resting-state Functional MRI (rsfMRI) Connectivity</p>
+            <p class="pub-authors">ATL Leong, X Wang, Y Zhang, <span class="me">L Xie</span>, EX Wu</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge pub-badge-first">ISMRM 2023 <span class="status-highlight">Oral</span></span>
+            <p class="pub-title">Short Single Pulse Optogenetic fMRI Mapping of Long-range Downstream Targets in Thalamo-cortical Pathways</p>
+            <p class="pub-authors"><span class="me">L Xie</span>, X Wang, T Ma, H Zeng, J Wen, P Cao, EX Wu, ATL Leong</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge">ISMRM 2023 <span class="status-highlight">Oral</span></span>
+            <p class="pub-title">Optogenetic fMRI Reveals Neural Adaptation Properties Beyond Local Olfactory Circuits</p>
+            <p class="pub-authors">T Ma, X Wang, <span class="me">L Xie</span>, J Wen, PS Chong, P Cao, LW Lim, EX Wu, ATL Leong</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge">ISMRM 2023</span>
+            <p class="pub-title">Pharmacological Inactivation of the Inhibitory Zona Incerta Decreased Resting-state Functional MRI Connectivity</p>
+            <p class="pub-authors">J Wen, X Wang, T Ma, <span class="me">L Xie</span>, ATL Leong, EX Wu</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge pub-badge-first">ISMRM 2022</span>
+            <p class="pub-title">Are Topographically Segregated Excitatory Neurons in Visual Thalamus Functionally Diverse? An Optogenetic fMRI Study</p>
+            <p class="pub-authors"><span class="me">L Xie</span>, X Wang, T Ma, PS Chong, LW Lim, P Cao, PL Khong, EX Wu, ATL Leong</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge">ISMRM 2022 <span class="status-highlight">Oral</span></span>
+            <p class="pub-title">Unravel the Role of Primary Olfactory Cortices in Olfactory Processing via Optogenetic fMRI</p>
+            <p class="pub-authors">T Ma, X Wang, <span class="me">L Xie</span>, PS Chong, P Cao, PL Khong, LW Lim, EX Wu, ATL Leong</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge">ISMRM 2022</span>
+            <p class="pub-title">Dissecting Brain-wide Olfactory Dysfunctions in Accelerated Aging Rodent Model</p>
+            <p class="pub-authors">T Ma, X Wang, <span class="me">L Xie</span>, PS Chong, V Sin, P Cao, PL Khong, LW Lim, ATL Leong, EX Wu</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge">ISMRM 2022 <span class="status-highlight">Oral</span></span>
+            <p class="pub-title">Thalamic Reticular Nucleus Exerts Long-range Cross-modal Modulation on Sensory Processing Depending on Inputs</p>
+            <p class="pub-authors">X Wang, ATL Leong, <span class="me">L Xie</span>, T Ma, PS Chong, LW Lim, P Cao, PL Khong, EX Wu</p>
+          </article>
+          <article class="pub-card card reveal">
+            <span class="pub-badge pub-badge-first">ISMRM 2021</span>
+            <p class="pub-title">Enhanced Multi-slice Partial Fourier MRI Reconstruction Using Residual Network</p>
+            <p class="pub-authors"><span class="me">L Xie</span>, Y Liu, L Xiao, P Cao, ATL Leong, EX Wu</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Linshan Xie · Exploring with curiosity, moving forward with warmth</p>
+      <p class="footer-note">Department of Electrical and Computer Engineering, The University of Hong Kong</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
